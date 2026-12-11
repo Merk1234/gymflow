@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF7F2">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="GymFlow">
+<title>GymFlow</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="app"><div id="view"></div></main>
+
+<div class="sheet" id="rest" role="status">
+  <svg class="ring" viewBox="0 0 54 54"><circle cx="27" cy="27" r="22" stroke="rgba(255,255,255,.12)"/><circle id="restArc" cx="27" cy="27" r="22" stroke="#F05A28" stroke-linecap="round" transform="rotate(-90 27 27)"/></svg>
+  <div><div class="t" id="restTime">0:00</div><div class="l" id="restLabel">Rest</div></div>
+  <div class="acts"><button id="restAdd">+15s</button><button id="restSkip">Skip</button></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<div class="tabs"><nav>
+  <a href="#/" data-tab="train"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11"/></svg>Train</a>
+  <a href="#/cardio" data-tab="cardio"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-6 5 12 2.5-6h4"/></svg>Cardio</a>
+  <a href="#/log" data-tab="log"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M8 14l2.5 2.5L16 10"/></svg>Log</a>
+</nav></div>
+
+<script src="figure.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
